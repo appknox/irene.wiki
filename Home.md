@@ -1,1 +1,1 @@
-Welcome to the irene wiki! By: MOHAMMED ISRAIL
+Welcome to the irene wiki!
